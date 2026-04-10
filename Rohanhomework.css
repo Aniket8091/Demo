@@ -1,0 +1,26 @@
+body{
+    background-color: aqua;
+}
+
+
+
+
+.table{
+    border: 1px solid rgb(239, 7, 7);
+    cellpadding: 20px;
+    cellspacing: 20px;
+    margin-top: 50px;
+    margin-left: 170px;
+    height: 100px;
+    width: 1000px;
+    color: ;
+}
+.table thead
+.tableth,.table td{
+    text-align: center;
+    font-family: cursive;
+    background-color: bisque;
+    color: green;
+
+}
+

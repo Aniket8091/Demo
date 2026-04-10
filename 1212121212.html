@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    .image-container {
+      margin-top: 20px;
+    }
+
+    /* Default image (above 700px) */
+    .responsive-img {
+      width: 100%;
+      max-width: 600px;
+      content: url('headphone.jpg'); /* Replace with your image path */
+    }
+
+    /* When screen width is 700px or below, switch the image */
+    @media (max-width: 700px) {
+      .responsive-img {
+        content: url('headphone\ 11.jpg'); /* Replace with another image path */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <div class="image-container">
+    <img class="responsive-img" alt="Responsive Headphone Image">
+  </div>
+
+</body>
+</html>

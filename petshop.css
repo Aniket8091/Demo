@@ -1,0 +1,30 @@
+#img{
+    background-image: url(prt1.jpg);
+    background-size: cover;
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    float: left;
+}
+#img_1{
+    background-image: url(pet1.jpg);
+    background-size: cover;
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    float: left;
+}
+.msg{
+    color: darksalmon;
+    font-size: 2cm;
+    font-family: cursive;
+    text-decoration: underline;
+    background-color: blanchedalmond;
+}
+ul{
+    font-size: large;
+    font-weight: bold;
+    color: rgb(78, 5, 40);
+    text-align: center;
+    margin: auto;
+    width: 50px;
